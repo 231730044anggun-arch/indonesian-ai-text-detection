@@ -1,0 +1,7 @@
+﻿mode,split,total,wikipedia,ai,gemma26,gemma31,topics,groups,topics_shared_with_train
+random,train,1540,785,755,295,460,145,139,-
+random,validation,330,167,163,63,100,127,122,127
+random,test,329,168,161,63,98,127,123,127
+cross_topic,train,1540,785,755,295,460,102,97,-
+cross_topic,validation,330,167,163,63,100,22,21,0
+cross_topic,test,329,168,161,63,98,21,21,0

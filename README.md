@@ -1,0 +1,36 @@
+# Cross-Topic Generalization and Layer Ablation of CNN-BiLSTM for Indonesian AI-Generated Text Detection
+
+This coursework project compares detection on familiar and held-out topics in Indonesian. The current version covers data auditing, text cleaning and split generation. Model training and evaluation are pending.
+
+## Reproduce the data preparation
+
+Use Python 3.11 or newer. Both scripts use only the standard library. Run from the repository root without Python optimization flags.
+
+1. Download [DETECTAI train.csv at the pinned revision](https://huggingface.co/datasets/shouwiku/detectai-indonesian/resolve/7ba07fffc32ec81b0d6e660a1ebfea9ec9400fc0/train.csv) into 03_Dataset/train.csv. Keep its original bytes. The split script verifies SHA-256.
+2. Run the following commands.
+
+~~~sh
+python 03_Dataset/audit_dataset.py
+python 04_Kode/01_preprocess_split.py
+~~~
+
+The audit creates local statistics and a topic table. The second script regenerates the files in 03_Dataset/splits_145. Compare summary.csv with the committed version using git diff. The manifest records the source row and split membership. The audit JSON lists file checksums, topic aliases, excluded topics, Python version and seed.
+
+## Evaluation design
+
+Keep 2,199 of 2,240 documents after excluding five AI-only topics. Seed 42 controls both splits. The random split matches the counts of Wikipedia and both Gemma 4 variants in the topic-disjoint split. Six topic mappings keep translations and selected related concepts together, leaving 139 groups for 145 labels.
+
+| Split | Train | Validation | Test | Test topics also in training |
+| --- | ---: | ---: | ---: | ---: |
+| Random | 1540 | 330 | 329 | 127 of 127 |
+| Cross-topic | 1540 | 330 | 329 | 0 of 21 |
+
+Use only text as input and label as target (0 Wikipedia, 1 Gemma). Fit vocabulary and TF-IDF on each training partition separately. Select configurations on validation data and reserve test data for final evaluation. Planned comparisons include logistic regression, CNN, BiLSTM and CNN-BiLSTM.
+
+## Scope and attribution
+
+The classes differ in source and formatting. Scores may reflect source style. Topic partitions do not eliminate all semantic similarity, and test examples differ between scenarios. This dataset cannot establish authorship of individual student papers.
+
+Source: M. J. Kusuma (2026), [DETECTAI Indonesian](https://huggingface.co/datasets/shouwiku/detectai-indonesian). Refer to the source for citation and reuse terms. Raw text and article PDFs are excluded.
+
+Codex assisted with dataset auditing, preprocessing, split implementation and repository documentation. The project is in progress.

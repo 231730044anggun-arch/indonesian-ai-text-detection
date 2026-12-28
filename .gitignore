@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/03_Dataset/
+/03_Dataset/*
+!/03_Dataset/audit_dataset.py
+!/03_Dataset/splits_145/
+/03_Dataset/splits_145/*
+!/03_Dataset/splits_145/summary.csv
+!/04_Kode/
+/04_Kode/*
+!/04_Kode/01_preprocess_split.py
