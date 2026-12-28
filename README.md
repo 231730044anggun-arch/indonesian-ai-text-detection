@@ -1,6 +1,15 @@
 # Cross-Topic Generalization and Layer Ablation of CNN-BiLSTM for Indonesian AI-Generated Text Detection
 
-This coursework project compares detection on familiar and held-out topics in Indonesian. All eight model/split runs and held-out evaluations are complete. See 05_Hasil/final/KAJIAN.md for the findings and limitations.
+This coursework project evaluates Indonesian AI-generated text detectors on a random split and a topic-disjoint split. The [Colab notebook](04_Kode/00_Colab_Environment.ipynb) reproduces the experiments. See the [full test metrics](05_Hasil/final/test_metrics.csv) and the [analysis and limitations](05_Hasil/final/KAJIAN.md).
+
+| Model | Random test macro-F1 | Cross-topic test macro-F1 |
+| --- | ---: | ---: |
+| TF-IDF + logistic regression | 99.09% | 96.35% |
+| CNN | 97.26% | 94.83% |
+| BiLSTM | 98.18% | 96.96% |
+| CNN-BiLSTM | 95.44% | 96.05% |
+
+BiLSTM had the highest macro-F1 on the cross-topic test set. An exploratory exact McNemar test comparing BiLSTM with logistic regression on that partition yielded p = 0.754.
 
 ## Reproduce the data preparation
 
@@ -33,7 +42,7 @@ The classes differ in source and formatting. Scores may reflect source style. To
 
 Source: M. J. Kusuma (2026), [DETECTAI Indonesian](https://huggingface.co/datasets/shouwiku/detectai-indonesian). Refer to the source for citation and reuse terms. Raw text and article PDFs are excluded.
 
-Codex assisted with dataset auditing, preprocessing, split implementation and repository documentation. The project is in progress.
+Codex assisted with implementation, experiment execution, analysis, repository documentation and manuscript drafting. The scope of that assistance is disclosed in the draft manuscript.
 
 ## Run in Google Colab
 
