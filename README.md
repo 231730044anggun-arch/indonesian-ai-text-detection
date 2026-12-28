@@ -40,3 +40,7 @@ Codex assisted with dataset auditing, preprocessing, split implementation and re
 Open 04_Kode/00_Colab_Environment.ipynb using File > Upload notebook at https://colab.research.google.com/. Choose Runtime > Run all. No GitHub credentials or Drive mount are required. The notebook includes the preparation script from 3594542, verifies six CSV hashes and checks PyTorch and scikit-learn on synthetic inputs. CPU is sufficient. Use a GPU if available for later training.
 
 The session writes environment.json and versions.txt under uas_detectai_145. Save these before disconnecting. Package versions are detected at run time. No scores from the synthetic check belong in the paper.
+
+## Validation baseline
+
+Sections 8-11 of the Colab notebook fit separate training vocabularies and pad or truncate to 256 tokens. A separate TF-IDF pipeline uses unpadded text, word and punctuation unigrams/bigrams with document frequency at least two, and L2 logistic regression. The final test partitions remain reserved. See 05_Hasil/baseline_tokens.csv and baseline_validation.csv for observed CPU results (scikit-learn 1.6.1). Matrix rows are actual and columns predicted, in Wikipedia then Gemma order. The ZIP produced by Colab includes encoded documents and is for local use only. AI assistance included tokenization, baseline implementation and validation.

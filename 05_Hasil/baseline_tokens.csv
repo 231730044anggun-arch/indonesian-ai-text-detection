@@ -1,0 +1,5 @@
+mode,part,vocab_size,shape,p95,truncated,unknown_pct
+random,train,14261,"[1540, 256]",222,2,0.0
+random,validation,14261,"[330, 256]",221,0,5.015
+cross_topic,train,14295,"[1540, 256]",222,3,0.0
+cross_topic,validation,14295,"[330, 256]",224,0,5.238
