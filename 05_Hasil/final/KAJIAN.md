@@ -60,4 +60,4 @@ Pemisahan 139 kelompok menjamin label topik dan padanan terdaftar tidak tumpang 
 
 Tiga ide skripsi yang layak diuji secara independen adalah (1) anotasi ulang topik oleh dua penilai dan pengujian ulang lintas topik, (2) evaluasi lintas keluarga LLM dengan pasangan sumber manusia yang sebanding, (3) kalibrasi ambang dan opsi abstain untuk mengurangi salah tuduh pada tulisan manusia. Pengulangan dengan beberapa seed dan kelompok uji diperlukan untuk mengukur ketidakpastian.
 
-Codex membantu implementasi, menjalankan eksperimen, dan menyusun analisis. Panduan UAS menyebut bantuan bahasa dan debugging. Cakupan aktual lebih luas dan perlu dikonfirmasi dengan dosen sebelum digunakan dalam naskah.
+OpenAI Codex membantu penelusuran literatur, perancangan penelitian, pengolahan data, penulisan dan perbaikan kode, pelatihan dan evaluasi model, interpretasi hasil, pembuatan gambar, dokumentasi repositori, serta penyusunan dan penyuntingan naskah.
