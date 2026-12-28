@@ -16,3 +16,9 @@
 /05_Hasil/*
 !/05_Hasil/baseline_tokens.csv
 !/05_Hasil/baseline_validation.csv
+!/05_Hasil/cnn/
+/05_Hasil/cnn/*
+!/05_Hasil/cnn/*history.csv
+!/05_Hasil/cnn/cnn_validation.csv
+!/05_Hasil/cnn/config.json
+!/05_Hasil/cnn/cnn_curves.png

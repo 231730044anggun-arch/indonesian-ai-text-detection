@@ -44,3 +44,7 @@ The session writes environment.json and versions.txt under uas_detectai_145. Sav
 ## Validation baseline
 
 Sections 8-11 of the Colab notebook fit separate training vocabularies and pad or truncate to 256 tokens. A separate TF-IDF pipeline uses unpadded text, word and punctuation unigrams/bigrams with document frequency at least two, and L2 logistic regression. The final test partitions remain reserved. See 05_Hasil/baseline_tokens.csv and baseline_validation.csv for observed CPU results (scikit-learn 1.6.1). Matrix rows are actual and columns predicted, in Wikipedia then Gemma order. The ZIP produced by Colab includes encoded documents and is for local use only. AI assistance included tokenization, baseline implementation and validation.
+
+## Text CNN validation
+
+Run the notebook through sections 12 and 13. The CNN uses 128-dimensional embeddings, 64 width-3 filters, max pooling over valid windows only, a 32-unit ReLU layer and dropout 0.3. Select weights by minimum validation BCE with patience 3. Training uses Adam (0.001), batch 32, seed 42, up to 15 epochs. Elapsed time includes epoch-end train and validation passes. No test scores are reported. See 05_Hasil/cnn for metrics, curves and histories. Download private archives from the runtime before disconnecting. AI assistance extended to CNN implementation, execution and reporting.
