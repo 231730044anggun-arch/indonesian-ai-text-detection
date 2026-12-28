@@ -34,3 +34,9 @@ The classes differ in source and formatting. Scores may reflect source style. To
 Source: M. J. Kusuma (2026), [DETECTAI Indonesian](https://huggingface.co/datasets/shouwiku/detectai-indonesian). Refer to the source for citation and reuse terms. Raw text and article PDFs are excluded.
 
 Codex assisted with dataset auditing, preprocessing, split implementation and repository documentation. The project is in progress.
+
+## Run in Google Colab
+
+Open 04_Kode/00_Colab_Environment.ipynb using File > Upload notebook at https://colab.research.google.com/. Choose Runtime > Run all. No GitHub credentials or Drive mount are required. The notebook includes the preparation script from 3594542, verifies six CSV hashes and checks PyTorch and scikit-learn on synthetic inputs. CPU is sufficient. Use a GPU if available for later training.
+
+The session writes environment.json and versions.txt under uas_detectai_145. Save these before disconnecting. Package versions are detected at run time. No scores from the synthetic check belong in the paper.
