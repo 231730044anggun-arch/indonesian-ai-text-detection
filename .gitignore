@@ -22,3 +22,17 @@
 !/05_Hasil/cnn/cnn_validation.csv
 !/05_Hasil/cnn/config.json
 !/05_Hasil/cnn/cnn_curves.png
+!/04_Kode/02_audit_final.py
+!/05_Hasil/final/
+/05_Hasil/final/*
+!/05_Hasil/final/*history.csv
+!/05_Hasil/final/test_metrics.csv
+!/05_Hasil/final/test_confusion.png
+!/05_Hasil/final/loss_curves.png
+!/05_Hasil/final/paired_comparison.csv
+!/05_Hasil/final/ablation.csv
+!/05_Hasil/final/generalization.csv
+!/05_Hasil/final/by_source.csv
+!/05_Hasil/final/sequence_validation.csv
+!/05_Hasil/final/KAJIAN.md
+!/05_Hasil/final/environment.json

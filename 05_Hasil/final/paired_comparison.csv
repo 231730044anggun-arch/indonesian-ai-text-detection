@@ -1,0 +1,7 @@
+mode,against,hybrid_only_correct,other_only_correct
+random,lr,2,14
+random,cnn,6,12
+random,bilstm,4,13
+cross_topic,lr,7,8
+cross_topic,cnn,10,6
+cross_topic,bilstm,5,8

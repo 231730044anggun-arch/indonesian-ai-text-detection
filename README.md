@@ -1,6 +1,6 @@
 # Cross-Topic Generalization and Layer Ablation of CNN-BiLSTM for Indonesian AI-Generated Text Detection
 
-This coursework project compares detection on familiar and held-out topics in Indonesian. The current version covers data auditing, text cleaning and split generation. Model training and evaluation are pending.
+This coursework project compares detection on familiar and held-out topics in Indonesian. All eight model/split runs and held-out evaluations are complete. See 05_Hasil/final/KAJIAN.md for the findings and limitations.
 
 ## Reproduce the data preparation
 
@@ -25,7 +25,7 @@ Keep 2,199 of 2,240 documents after excluding five AI-only topics. Seed 42 contr
 | Random | 1540 | 330 | 329 | 127 of 127 |
 | Cross-topic | 1540 | 330 | 329 | 0 of 21 |
 
-Use only text as input and label as target (0 Wikipedia, 1 Gemma). Fit vocabulary and TF-IDF on each training partition separately. Select configurations on validation data and reserve test data for final evaluation. Planned comparisons include logistic regression, CNN, BiLSTM and CNN-BiLSTM.
+Use only text as input and label as target (0 Wikipedia, 1 Gemma). Fit vocabulary and TF-IDF on each training partition separately. Select configurations on validation data and reserve test data for final evaluation. Comparisons include logistic regression, CNN, BiLSTM and CNN-BiLSTM.
 
 ## Scope and attribution
 
@@ -47,4 +47,8 @@ Sections 8-11 of the Colab notebook fit separate training vocabularies and pad o
 
 ## Text CNN validation
 
-Run the notebook through sections 12 and 13. The CNN uses 128-dimensional embeddings, 64 width-3 filters, max pooling over valid windows only, a 32-unit ReLU layer and dropout 0.3. Select weights by minimum validation BCE with patience 3. Training uses Adam (0.001), batch 32, seed 42, up to 15 epochs. Elapsed time includes epoch-end train and validation passes. No test scores are reported. See 05_Hasil/cnn for metrics, curves and histories. Download private archives from the runtime before disconnecting. AI assistance extended to CNN implementation, execution and reporting.
+Run the notebook through sections 12 and 13. The CNN uses 128-dimensional embeddings, 64 width-3 filters, max pooling over valid windows only, a 32-unit ReLU layer and dropout 0.3. Select weights by minimum validation BCE with patience 3. Training uses Adam (0.001), batch 32, seed 42, up to 15 epochs. Elapsed time includes epoch-end train and validation passes. Test scores are reported separately in 05_Hasil/final/test_metrics.csv. See 05_Hasil/cnn for metrics, curves and histories. Download private archives from the runtime before disconnecting. AI assistance extended to CNN implementation, execution and reporting.
+
+## Final experiments
+
+Run the complete notebook on Colab CPU. Sections 16-18 train both recurrent architectures and evaluate all four frozen models. Use the same seed and split hashes. Use Python and package versions recorded in 05_Hasil/final/environment.json. Individual times and scores can vary by runtime. Save the private ZIP files from uas_detectai_145. To audit a fresh run, extract the evaluation ZIP into 05_Hasil/final locally after regenerating the splits, then run python 04_Kode/02_audit_final.py. The audit needs the private test_predictions.csv file included in that ZIP. Leave individual texts, vocabularies, weights and predictions out of Git. Codex assisted with recurrent models, testing and analysis as well.

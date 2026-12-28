@@ -1,0 +1,21 @@
+{
+  "python": "3.13.18",
+  "packages": {
+    "torch": "2.14.1+cpu",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0"
+  },
+  "device": "CPU",
+  "cuda": null,
+  "seed": 42,
+  "checksums": {
+    "cross_topic/test.csv": "cb39830fb7bef97338d2b3e1aa90681176e90c85a599f760387747b8cc262596",
+    "cross_topic/train.csv": "dbd8012d23e5c2b7035d81186bf172be4b457182463e32e3835cb9ea490b8e7c",
+    "cross_topic/validation.csv": "7b996e82b32c1f5d5caca350b97f709e76b586e0525a64d1cca9b9df431344ac",
+    "random/test.csv": "2de93e110d4a17a95a8e3dc33bf846db0a0068bdce10bebb0f9c7b3f0d354bee",
+    "random/train.csv": "41124aa5e30b7082b13c853ef1ba736674cb4496d2fbfe5a831ce75008a7d539",
+    "random/validation.csv": "2f5c0642b5b541082fe407d6c0c80198456d1508b57e39a9bd9beb7f116f21e1"
+  }
+}
