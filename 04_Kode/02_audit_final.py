@@ -1,10 +1,17 @@
 """Audit final test predictions exported from Colab. Python standard library only."""
 from pathlib import Path
 from collections import Counter
-import csv, math, json
+import argparse, csv, math, json
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT/'05_Hasil'/'final'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--results', type=Path, default=ROOT/'05_Hasil'/'final',
+                    help='Directory containing the extracted evaluation ZIP')
+OUT = parser.parse_args().results
+if not __debug__:
+    raise RuntimeError('Run without -O so all audit checks are active.')
+if not (OUT/'test_predictions.csv').is_file():
+    parser.error('Extract Anggun_Evaluation_145.zip first and pass --results with the extraction directory.')
 DATA = ROOT/'03_Dataset'/'splits_145'
 def read(f):
     with f.open(encoding='utf-8-sig',newline='') as stream:
